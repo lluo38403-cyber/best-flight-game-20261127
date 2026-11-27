@@ -1,6 +1,10 @@
 # Sky Courier: Ring Run
 
-A complete, original flight game for the make.fun best flight game bounty.
+[![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/lluo38403-cyber/best-flight-game-20261127/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/lluo38403-cyber/best-flight-game-20261127/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+
+A complete, original flight game for the make.fun best flight game bounty. See the bounty at https://make.fun/bounty/best-flight-game-20261126-0057.
 Fly the courier plane through three sorties over a dawn valley: thread six
 gold rings, drop supplies to three villages along the river road, and bring
 her home onto runway 09.
